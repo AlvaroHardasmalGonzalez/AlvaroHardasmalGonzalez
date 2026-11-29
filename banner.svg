@@ -1,1 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260">
+  <defs>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#e2fbf7" />
+      <stop offset="100%" stop-color="#8bf0e2" />
+    </linearGradient>
+  </defs>
 
+  <text x="40" y="68" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="500" letter-spacing="4">¡HOLA! SOY</text>
+
+  <text x="36" y="150" fill="url(#nameGrad)" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="4">ÁLVARO</text>
+
+  <text x="40" y="192" fill="#a8c7da" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23" font-weight="500" letter-spacing="2.5">ESTUDIANTE DE INFORMÁTICA</text>
+
+  <text x="40" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">
+    <tspan fill="#4fd1c5">&gt;_</tspan>
+    <tspan fill="#c9d1d9"> ~/estudiante_de_informatica </tspan>
+    <tspan fill="#4fd1c5">█</tspan>
+  </text>
+
+  <g transform="translate(575, 68)">
+    <rect x="0" y="0" width="305" height="142" rx="10" fill="none" stroke="#3b4856" stroke-width="1.5" />
+    <line x1="0" y1="28" x2="305" y2="28" stroke="#3b4856" stroke-width="1.2" />
+    <circle cx="18" cy="14" r="4" fill="#4b5b6b" />
+    <circle cx="32" cy="14" r="4" fill="#4b5b6b" />
+    <circle cx="46" cy="14" r="4" fill="#4b5b6b" />
+
+    <text x="20" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#9eaab6">
+      <tspan fill="#79c0ff">const</tspan> dev = <tspan fill="#a5d6ff">"Álvaro"</tspan>;
+    </text>
+
+    <rect x="20" y="78" width="88" height="6" rx="3" fill="#303b47" />
+    <rect x="116" y="78" width="52" height="6" rx="3" fill="#3d4c5c" />
+    <rect x="38" y="94" width="66" height="6" rx="3" fill="#3d4c5c" />
+    <rect x="112" y="94" width="82" height="6" rx="3" fill="#303b47" />
+    <rect x="20" y="110" width="44" height="6" rx="3" fill="#303b47" />
+    <rect x="20" y="124" width="12" height="2" rx="1" fill="#4fd1c5" />
+  </g>
+</svg>
