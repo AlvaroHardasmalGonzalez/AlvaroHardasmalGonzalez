@@ -5,21 +5,28 @@
 
 ---
 
-### 👨‍💻 Sobre mí
-
-> Estudiante de Ingeniería Informática. Proyectos propios para aprender y código de la carrera.
-
----
-
-### 🧰 Stack y herramientas
+<h3 align="center">👨‍💻 Sobre mí</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,py,r,mysql,git,vscode&theme=dark" alt="Tecnologías y herramientas" />
+  Estudiante de Ingeniería Informática. Proyectos propios para aprender y código de la carrera.
 </p>
 
 ---
 
-### 📊 Estadísticas de GitHub
+<h3 align="center">🧰 Stack y herramientas</h3>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="42" alt="Java" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="42" alt="Python" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" height="42" alt="R" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="42" alt="MySQL" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="42" alt="Git" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="42" alt="VS Code" />
+</p>
+
+---
+
+<h3 align="center">📊 Estadísticas de GitHub</h3>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AlvaroHardasmalGonzalez&show_icons=true&theme=tokyonight&bg_color=00000000&hide_border=true&locale=es&count_private=true&include_all_commits=true&hide_rank=true&card_width=495&custom_title=Estad%C3%ADsticas%20de%20GitHub" width="495" alt="Estadísticas de GitHub" />
@@ -35,7 +42,7 @@
 
 ---
 
-### 📫 Contacto y redes
+<h3 align="center">📫 Contacto y redes</h3>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/alvarohardasmal" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
