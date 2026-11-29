@@ -12,7 +12,6 @@ Soy estudiante de informática y uso este perfil como cuaderno de pruebas y repo
 - 🎓 Cursando el grado en Ingeniería Informática.
 - 🛠️ Construyendo proyectos personales para afianzar teoría y probar tecnologías nuevas.
 - 📚 Interesado en algoritmia, bases de datos, arquitectura de computadores y desarrollo de aplicaciones.
-- ⚡ En constante aprendizaje (y peleándome con algún que otro bug).
 
 ---
 
