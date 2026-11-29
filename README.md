@@ -36,9 +36,20 @@
   <img src="./contacto.svg" alt="Contacto y redes" width="100%">
 </p>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/alvarohardasmal" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:alvarohardasmalgonzalez@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.instagram.com/aalvarohg._" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://discord.com/users/alvarohg._" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/alvarohardasmal" target="_blank">
+    <img src="./btn-linkedin.svg" alt="LinkedIn" width="195">
+  </a>
+  &nbsp;
+  <a href="mailto:alvarohardasmalgonzalez@gmail.com">
+    <img src="./btn-email.svg" alt="Email" width="195">
+  </a>
+  &nbsp;
+  <a href="https://instagram.com/aalvarohg._" target="_blank">
+    <img src="./btn-instagram.svg" alt="Instagram" width="195">
+  </a>
+  &nbsp;
+  <a href="https://discord.com/users/alvarohg._" target="_blank">
+    <img src="./btn-discord.svg" alt="Discord" width="195">
+  </a>
+</p>
