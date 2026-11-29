@@ -1,16 +1,56 @@
-## Hi there 👋
+<div align="center">
+  <h1>Hola, soy Álvaro 👋</h1>
+  <p>Estudiante de Ingeniería Informática | Aprendiendo a base de construir proyectos</p>
+</div>
 
-<!--
-**AlvaroHardasmalGonzalez/AlvaroHardasmalGonzalez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 👨‍💻 Sobre mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Soy estudiante de informática y uso este perfil como cuaderno de pruebas y repositorio de aprendizaje. Entre prácticas de la carrera y proyectos propios, me gusta explorar cómo funcionan las cosas por debajo y crear herramientas útiles para resolver problemas reales.
+
+- 🎓 Cursando el grado en Ingeniería Informática.
+- 🛠️ Construyendo proyectos personales para afianzar teoría y probar tecnologías nuevas.
+- 📚 Interesado en algoritmia, bases de datos, arquitectura de computadores y desarrollo de aplicaciones.
+- ⚡ En constante aprendizaje (y peleándome con algún que otro bug).
+
+---
+
+### 🧰 Tecnologías y herramientas
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+</div>
+
+---
+
+### 📊 Estadísticas de GitHub
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlvaroHardasmalGonzalez&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlvaroHardasmalGonzalez&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones en GitHub" />
+</div>
+
+---
+
+### 📫 Contacto
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/TU_LINKEDIN" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:tu.correo@ejemplo.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>
