@@ -22,15 +22,15 @@
 ### 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlvaroHardasmalGonzalez&show_icons=true&theme=tokyonight&hide_border=true&locale=es&count_private=true&include_all_commits=true&hide_rank=true&card_width=495&custom_title=Estad%C3%ADsticas%20de%20GitHub" width="495" alt="Estadísticas de GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AlvaroHardasmalGonzalez&show_icons=true&theme=tokyonight&bg_color=00000000&hide_border=true&locale=es&count_private=true&include_all_commits=true&hide_rank=true&card_width=495&custom_title=Estad%C3%ADsticas%20de%20GitHub" width="495" alt="Estadísticas de GitHub" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlvaroHardasmalGonzalez&layout=compact&theme=tokyonight&hide_border=true&locale=es&card_width=495" width="495" alt="Lenguajes más usados" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlvaroHardasmalGonzalez&layout=compact&theme=tokyonight&bg_color=00000000&hide_border=true&locale=es&card_width=495" width="495" alt="Lenguajes más usados" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AlvaroHardasmalGonzalez&theme=tokyonight&hide_border=true&locale=es&card_width=495&card_height=195" width="495" alt="Racha de contribuciones en GitHub" />
+  <img src="https://streak-stats.demolab.com?user=AlvaroHardasmalGonzalez&theme=tokyonight&background=00000000&hide_border=true&locale=es&card_width=495&card_height=195" width="495" alt="Racha de contribuciones en GitHub" />
 </p>
 
 ---
