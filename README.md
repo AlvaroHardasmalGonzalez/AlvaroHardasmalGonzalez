@@ -30,16 +30,17 @@ Soy estudiante de informática y uso este perfil como cuaderno de pruebas y repo
 
 ### 📊 Estadísticas de GitHub
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlvaroHardasmalGonzalez&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlvaroHardasmalGonzalez&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados" />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AlvaroHardasmalGonzalez&show_icons=true&theme=tokyonight&hide_border=true&locale=es&count_private=true&include_all_commits=true&hide_rank=true&card_width=495&custom_title=Estad%C3%ADsticas%20de%20GitHub" width="495" alt="Estadísticas de GitHub" />
+</p>
 
-<br />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlvaroHardasmalGonzalez&layout=compact&theme=tokyonight&hide_border=true&locale=es&card_width=495" width="495" alt="Lenguajes más usados" />
+</p>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones en GitHub" />
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AlvaroHardasmalGonzalez&theme=tokyonight&hide_border=true&locale=es&card_width=495&card_height=195" width="495" alt="Racha de contribuciones en GitHub" />
+</p>
 
 ---
 
