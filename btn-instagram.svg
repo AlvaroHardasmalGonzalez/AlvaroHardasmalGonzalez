@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <defs>
+    <linearGradient id="igGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f58529" />
+      <stop offset="50%" stop-color="#dd2a7b" />
+      <stop offset="100%" stop-color="#8134af" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="198" height="58" rx="12" fill="none" stroke="#303d4a" stroke-width="1.5" />
+  <g transform="translate(38, 17)">
+    <rect x="2" y="2" width="22" height="22" rx="6" fill="none" stroke="url(#igGrad)" stroke-width="2.2" />
+    <circle cx="13" cy="13" r="5" fill="none" stroke="url(#igGrad)" stroke-width="2.2" />
+    <circle cx="19" cy="7" r="1.4" fill="#dd2a7b" />
+  </g>
+  <text x="76" y="35.5" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">Instagram</text>
+</svg>
