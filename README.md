@@ -4,10 +4,8 @@
 
 ---
 
-<h3 align="center">👨‍💻 Sobre mí</h3>
-
 <p align="center">
-  En esta cuenta voy reuniendo el código en el que trabajo: a veces son proyectos propios que desarrollo a modo de aprendizaje, y otras veces proyectos universitarios que me interesa dejar organizados por aquí.
+  <img src="./sobre-mi.svg" alt="Sobre mí" width="100%">
 </p>
 
 ---
