@@ -8,7 +8,7 @@
 <h3 align="center">👨‍💻 Sobre mí</h3>
 
 <p align="center">
-  Estudiante de Ingeniería Informática. Proyectos propios para aprender y código de la carrera.
+  En esta cuenta voy reuniendo el código en el que trabajo: a veces son proyectos propios que desarrollo a modo de aprendizaje, y otras veces proyectos universitarios que me interesa dejar organizados por aquí.
 </p>
 
 ---
