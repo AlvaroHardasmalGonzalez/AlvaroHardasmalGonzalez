@@ -1,7 +1,6 @@
-<div align="center">
-  <h1>Hola, soy Álvaro 👋</h1>
-  <p>Estudiante de Ingeniería Informática | Aprendiendo a base de construir proyectos</p>
-</div>
+<p align="center">
+  <img src="./banner.svg" alt="Banner de Álvaro" width="100%">
+</p>
 
 ---
 
