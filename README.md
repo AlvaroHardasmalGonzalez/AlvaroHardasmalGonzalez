@@ -7,24 +7,15 @@
 
 ### 👨‍💻 Sobre mí
 
-Soy estudiante de informática y uso este perfil como cuaderno de pruebas y repositorio de aprendizaje. Entre prácticas de la carrera y proyectos propios, me gusta explorar cómo funcionan las cosas por debajo y crear herramientas útiles para resolver problemas reales.
-
-- 🎓 Cursando el grado en Ingeniería Informática.
-- 🛠️ Construyendo proyectos personales para afianzar teoría y probar tecnologías nuevas.
-- 📚 Interesado en algoritmia, bases de datos, arquitectura de computadores y desarrollo de aplicaciones.
+> Estudiante de Ingeniería Informática. Proyectos propios para aprender y código de la carrera.
 
 ---
 
-### 🧰 Tecnologías y herramientas
+### 🧰 Stack y herramientas
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,py,r,mysql,git,vscode&theme=dark" alt="Tecnologías y herramientas" />
+</p>
 
 ---
 
