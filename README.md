@@ -16,7 +16,9 @@
 
 ---
 
-<h3 align="center">📊 Estadísticas de GitHub</h3>
+<p align="center">
+  <img src="./estadisticas.svg" alt="Estadísticas de GitHub" width="100%">
+</p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AlvaroHardasmalGonzalez&show_icons=true&theme=tokyonight&bg_color=00000000&hide_border=true&hide_title=true&locale=es&count_private=true&include_all_commits=true&rank_icon=github" alt="Estadísticas de GitHub" />
